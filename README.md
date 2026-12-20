@@ -137,7 +137,7 @@ Report only events with more than two confirmed bookings, showing event ID, titl
 ---
 
 ## Viva Video
-[EventHive Viva Video](<ADD_YOUR_VIVA_VIDEO_LINK_HERE>)
+[EventHive Viva Video](https://drive.google.com/drive/folders/1Apqyb-KfdiI23GsSv0T9n_8bcoTwa7gT?usp=sharing)
 
 ---
 
